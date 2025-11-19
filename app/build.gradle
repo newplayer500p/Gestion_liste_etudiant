@@ -1,0 +1,29 @@
+plugins {
+    id 'java'                        // source set, compilation
+    id 'application'                 // tâche run
+    id 'org.openjfx.javafxplugin' version '0.1.0' // plugin OpenJFX (gère le module-path natif)
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(24)
+    }
+}
+
+application {
+    // classe qui contient launch(...) dans src/main/java
+    mainClass = 'org.example.Main'
+}
+
+javafx {
+    version = "24"
+    modules = [ 'javafx.controls', 'javafx.fxml' ]
+}
+
+dependencies {
+    implementation "mysql:mysql-connector-java:8.0.33"
+}

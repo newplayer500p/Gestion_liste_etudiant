@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" 
+            fx:controller="org.example.controller.DashboardController">
+
+    <!-- BARRE D'OUTILS EN HAUT -->
+    <top>
+        <ToolBar>
+            <TextField fx:id="searchField" promptText="Rechercher (numéro ou nom)" />
+            <Button text="Rechercher" onAction="#handleSearch" />
+            <Separator />
+            <Button text="Ajouter" onAction="#handleAdd" />
+            <Button text="Modifier" onAction="#handleEdit" />
+            <Button text="Supprimer" onAction="#handleDelete" />
+            <Button text="Exporter CSV" onAction="#handleExport" />
+            <Button text="Actualiser" onAction="#refresh" />
+        </ToolBar>
+    </top>
+
+    <!-- TABLEAU PRINCIPAL -->
+    <center>
+        <TableView fx:id="table">
+            <columns>
+
+                <TableColumn fx:id="colNumero" text="N° inscription" prefWidth="140" />
+                <TableColumn fx:id="colNom" text="Nom" prefWidth="120" />
+                <TableColumn fx:id="colPrenom" text="Prénom" prefWidth="120" />
+                <TableColumn fx:id="colDateNaissance" text="Date naissance" prefWidth="120" />
+                <TableColumn fx:id="colNiveau" text="Niveau" prefWidth="100" />
+                <TableColumn fx:id="colTel" text="Téléphone" prefWidth="120" />
+
+                <!-- Colonne sexe -->
+                <TableColumn fx:id="colSexe" text="Sexe" prefWidth="100" />
+
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>

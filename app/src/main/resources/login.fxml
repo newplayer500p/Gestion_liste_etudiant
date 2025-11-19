@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml" 
+           fx:controller="org.example.controller.LoginController" 
+           stylesheets="@styles.css"
+           fx:id="loginPane"
+           styleClass="root">
+  <VBox alignment="CENTER" spacing="24" maxWidth="400" styleClass="login-container">
+    <padding>
+      <Insets top="40" right="40" bottom="40" left="40"/>
+    </padding>
+    <!-- Titre -->
+    <Label text="Administration" styleClass="login-title">
+      <font>
+        <Font name="System Bold" size="28"/>
+      </font>
+    </Label>
+    <Label text="Connectez-vous pour continuer" textFill="#64748b">
+      <font>
+        <Font size="14"/>
+      </font>
+    </Label>
+    <!-- Formulaire -->
+    <VBox spacing="16" VBox.vgrow="ALWAYS">
+      <VBox spacing="8">
+        <Label text="Nom d'utilisateur" textFill="#475569">
+          <font>
+            <Font name="System Bold" size="13"/>
+          </font>
+        </Label>
+        <TextField fx:id="usernameField" promptText="Entrez votre nom d'utilisateur"/>
+      </VBox>
+      <VBox spacing="8">
+        <Label text="Mot de passe" textFill="#475569">
+          <font>
+            <Font name="System Bold" size="13"/>
+          </font>
+        </Label>
+        <PasswordField fx:id="passwordField" promptText="Entrez votre mot de passe"/>
+      </VBox>
+      <Button fx:id="loginButton" text="Se connecter" onAction="#handleLogin" maxWidth="Infinity">
+        <font>
+          <Font name="System Bold" size="14"/>
+        </font>
+      </Button>
+    </VBox>
+  </VBox>
+</StackPane>
